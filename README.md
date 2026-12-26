@@ -1,4 +1,11 @@
-## Hi there 👋
+### Hi, I'm Aliza
+
+BS Mathematics graduate exploring computational complexity, formal reasoning, and quantitative modeling.
+
+- **Focus:** Random 3-SAT phase transitions, DPLL/SAT solvers, reproducible Python experiments
+- **Tools:** Python, NumPy, Matplotlib, Git
+- **Currently building:** Clean research scripts and notes for quantitative & alignment fellowships
+- 
 
 <!--
 **aliza51214/aliza51214** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
